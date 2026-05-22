@@ -7,7 +7,7 @@ internal class Program
         // Console.WriteLine("Digite um  numero");
         // int numero = Convert.ToInt32(Console.ReadLine());
 
-        int num1 = 2019;
+        int num1 = 1;
 
 
         Verificar(num1);
@@ -17,8 +17,6 @@ internal class Program
 
     public static void Verificar(int numero)
     {
-        string numStr = Convert.ToString(numero);
-        int num = numStr.Length;
         int milhao = numero / 1000000;
         int milhar = numero / 1000;
         int centena = numero / 100;
@@ -61,6 +59,15 @@ internal class Program
         if (unidade >= 1 && unidade <= 9)
         {
             System.Console.Write(Unidade[unidade]);
+        }
+
+        if (numero % 2 == 0)
+        {
+            System.Console.Write(" Reais");
+        }
+        else
+        {
+            System.Console.Write(" Real");
         }
     }
 
