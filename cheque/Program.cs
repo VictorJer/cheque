@@ -7,7 +7,7 @@ internal class Program
         // Console.WriteLine("Digite um  numero");
         // int numero = Convert.ToInt32(Console.ReadLine());
 
-        int num1 = 219;
+        int num1 = 2019;
 
 
         Verificar(num1);
@@ -19,9 +19,21 @@ internal class Program
     {
         string numStr = Convert.ToString(numero);
         int num = numStr.Length;
+        int milhao = numero / 1000000;
+        int milhar = numero / 1000;
         int centena = numero / 100;
         int dezena = numero % 100;
         int unidade = numero % 10;
+
+        if (milhao >= 1 && milhao <= 9)
+        {
+            System.Console.Write(Milhao[milhao]);
+        }
+
+        if (milhar >= 1 && milhar <= 9)
+        {
+            System.Console.Write(Milhar[milhar]);
+        }
 
 
         if (centena >= 1 && centena <= 9)
@@ -69,42 +81,70 @@ internal class Program
     public static string[] DezenaD =
     {
       "",
-      "Onze",
-      "Doze",
-      "Trese",
-      "quatorze",
-      "quinze",
-      "dezeseis",
-      "dezesete",
-      "dezoito",
-      "dezenove",
+      "Onze ",
+      "Doze ",
+      "Trese ",
+      "quatorze ",
+      "quinze ",
+      "dezeseis ",
+      "dezesete ",
+      "dezoito ",
+      "dezenove ",
     };
 
     public static string[] Dezena =
     {
         "",
-        "Dez",
-        "Vinte",
-        "Trinta",
-        "Quarenta",
-        "Cinquentra",
-        "Sesenta",
-        "Oitenta",
-        "noventa",
+        "Dez ",
+        "Vinte ",
+        "Trinta ",
+        "Quarenta ",
+        "Cinquentra ",
+        "Sesenta ",
+        "Oitenta ",
+        "noventa ",
     };
 
     public static string[] Centena =
     {
       "",
-      "Cem",
-      "duzentos",
-      "trezentos",
-      "quatrocentos",
-      "quinhentos",
-      "seiscentos",
-      "setecentos",
-      "oitocentos",
-      "novecentos"
+      "Cem ",
+      "duzentos ",
+      "trezentos ",
+      "quatrocentos ",
+      "quinhentos ",
+      "seiscentos ",
+      "setecentos ",
+      "oitocentos ",
+      "novecentos "
+    };
+
+    public static string[] Milhar =
+    {
+      "",
+      "Mil ",
+      "Dois Mil ",
+      "Tres Mil ",
+      "Quatro Mil ",
+      "Cinco Mil ",
+      "Seis Mil ",
+      "Sete Mil ",
+      "Oito Mil ",
+      "Nove Mil "
+    };
+
+    public static string[] Milhao =
+    {
+      "",
+      "Milhao ",
+      "Dois Milhoes ",
+      "Tres Milhoes ",
+      "Quatro Milhoes ",
+      "Cinco Milhoes ",
+      "Seis Milhoes ",
+      "Sete Milhoes ",
+      "Oito Milhoes ",
+      "Nove Milhoes "
     };
 }
 

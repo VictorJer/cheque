@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("cheque")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+39b829e6850f117342fc5bd3fdb1b91cf8933498")]
 [assembly: System.Reflection.AssemblyProductAttribute("cheque")]
 [assembly: System.Reflection.AssemblyTitleAttribute("cheque")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

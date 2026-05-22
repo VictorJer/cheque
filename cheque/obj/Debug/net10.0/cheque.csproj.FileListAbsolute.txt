@@ -12,3 +12,4 @@ C:\Users\victo\OneDrive\Documentos\cheque\cheque\obj\Debug\net10.0\refint\cheque
 C:\Users\victo\OneDrive\Documentos\cheque\cheque\obj\Debug\net10.0\cheque.pdb
 C:\Users\victo\OneDrive\Documentos\cheque\cheque\obj\Debug\net10.0\cheque.genruntimeconfig.cache
 C:\Users\victo\OneDrive\Documentos\cheque\cheque\obj\Debug\net10.0\ref\cheque.dll
+C:\Users\victo\OneDrive\Documentos\cheque\cheque\obj\Debug\net10.0\cheque.sourcelink.json
